@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+flask
+flask-cors
+sqlalchemy
+pydantic
+email-validator
+requests
+python-dotenv
+google-generativeai
+google-genai
+psycopg2-binary
